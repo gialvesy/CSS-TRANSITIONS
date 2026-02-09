@@ -1,0 +1,22 @@
+.arrow {
+position: relative;
+animation: moveArrow 4s linear infinite;
+}
+
+@keyframes moveArrow {
+0% {
+transform: translateX(0) rotateY(0deg);
+}
+
+50% {
+transform: translateX(400px) rotateY(0deg);
+}
+
+51% {
+transform: translateX(400px) rotateY(180deg);
+}
+
+100% {
+transform: translateX(0) rotateY(180deg);
+}
+}
